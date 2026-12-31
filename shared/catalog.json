@@ -1,0 +1,26 @@
+{
+ "about": "What is on a navigation card. The first pattern that fits a file decides (no upper/lower case). Read by both apps.",
+ "parts": [
+  {"id": "junk", "role": "junk", "match": ["^(\\.Spotlight-V100|\\.fseventsd|\\.Trashes|\\.TemporaryItems|System Volume Information|\\$RECYCLE\\.BIN)(/|$)", "(^|/)(\\._[^/]*|\\.DS_Store|Thumbs\\.db|desktop\\.ini)$", "^\\.(metadata_never_index|com\\.apple[^/]*)"]},
+  {"id": "marker", "role": "marker", "match": ["^G80MapTrimmer\\.json$"]},
+  {"id": "update", "role": "update", "title": "System update", "match": ["^(HU|essentials)(/|$)", "^(IBOX[^/]*|AppUpgrade[^/]*|\\.lge[^/]*|[^/]*\\.ver)$", "^g80apps/\\.installer(/|$)"]},
+  {"id": "map", "role": "map", "title": "Roads and streets", "match": ["^Data/Nation/NA/Map/VIT_NA\\.hafp\\d*$"]},
+  {"id": "voice", "role": "option", "keep": false, "title": "Voice destinations", "note": "Saying an address. Not tried with a trimmed map.", "match": ["^ASR/"]},
+  {"id": "buildings", "role": "option", "keep": false, "title": "3D buildings", "note": "Landmarks drawn in 3D.", "match": ["^Data/Nation/NA/Map/VIT_NA_3D_Landmark"]},
+  {"id": "terrain", "role": "option", "keep": false, "title": "Terrain and sky", "note": "Hills behind the map, and the sky.", "match": ["^Data/Nation/NA/RES20/SKIN/DEM\\.bin/"]},
+  {"id": "junctions", "role": "option", "keep": true, "title": "Junction pictures", "note": "The picture before a motorway exit.", "match": ["^Data/Nation/NA/PRM20H/VIT_NA_JunctionView"]},
+  {"id": "traffic", "role": "option", "keep": false, "title": "Usual traffic", "note": "Typical speeds by time of day. Arrival times get less exact without it.", "match": ["^Data/Nation/NA/Map/VIT_NA\\.haftpt\\d*$"]},
+  {"id": "adas", "role": "option", "keep": true, "title": "Driver assistance data", "note": "Curves and lanes. Keep it if your car has Highway Driving Assist.", "match": ["^Data/Nation/NA/Map/VIT_NA\\.hafaip\\d*$"]},
+  {"id": "alongroute", "role": "option", "keep": false, "title": "Places along the route", "note": "The \"Along Route\" list.", "match": ["^Data/Nation/NA/Search/(VIT_NA\\.hafpor|NA\\.hafird)$"]},
+  {"id": "kia", "role": "option", "keep": false, "title": "Kia pictures", "note": "A second set of pictures. Only for a Kia.", "match": ["^Data/Nation/NA/PRM20K/"]},
+  {"id": "search", "role": "search", "title": "Search", "match": ["^Data/Nation/NA/Search/"]},
+  {"id": "core", "role": "core", "title": "Map program", "match": ["^(Bin|Lib|Data|Text\\.Info)(/|$)"]},
+  {"id": "other", "role": "other", "title": "Apps and other files", "match": ["^"]}
+ ],
+ "searchOptions": [
+  {"id": "places", "keep": true, "title": "Places (POIs)", "note": "Finding shops, restaurants and gas stations. Their signs on the map stay."},
+  {"id": "addresses", "keep": true, "title": "Addresses", "note": "Finding streets, house numbers and crossings."}
+ ],
+ "needed": ["Bin/AppNavi", "Bin/AppNavi.sign", "Lib/libiEngine2.so", "Lib/libHafAuth3.so", "Data/Nation/NA/Map/VIT_NA.hafp", "Data/Nation/NA/Map/VIT_NA.hafr", "Data/Nation/NA/Map/VIT_NA.haftlt", "Data/Nation/NA/Map/VIT_NA_3D_MODEL_SYM.hafmma", "Data/Nation/NA/Map/MAPMODULE.bin", "Data/Nation/NA/Search/ihafs.info"],
+ "trigger": [".lge.upgrade.xml", ".lge.upgrade_enc.xml", "AppUpgrade"]
+}
