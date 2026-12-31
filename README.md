@@ -8,7 +8,7 @@ A full card holds about 27 GB. All of Illinois with 50 km around it, with search
 
 *The pictures show a made-up card, not real map data.*
 
-**Why?** The full map fills a 32 GB card. A small map leaves room on the same card for [G80 Apps](https://github.com/VladislavEkimtcov/g80-installer): CarPlay, other apps and your surround albums. Trim first, then add the apps. (The installer says "This is not a map card" about a freshly trimmed card. That is wrong and harmless: go on, and check that CarPlay is ticked.)
+**Why?** The full map fills a 32 GB card. A small map leaves room on the same card for [G80 Apps](https://github.com/VladislavEkimtcov/g80-installer): CarPlay, other apps and your surround albums. Trim first, then add the apps. (Installer 0.8.1 and older says "This is not a map card" about a freshly trimmed card. That is wrong and harmless: go on, and check that CarPlay is ticked.)
 
 ## Download
 
