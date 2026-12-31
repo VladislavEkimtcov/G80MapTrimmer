@@ -8,6 +8,8 @@ A full card holds about 27 GB. All of Illinois with 50 km around it, with search
 
 *The pictures show a made-up card, not real map data.*
 
+**Why?** The full map fills a 32 GB card. A small map leaves room on the same card for [G80 Apps](https://github.com/VladislavEkimtcov/g80-installer): CarPlay, other apps and your surround albums. Trim first, then add the apps. (The installer says "This is not a map card" about a freshly trimmed card. That is wrong and harmless: go on, and check that CarPlay is ticked.)
+
 ## Download
 
 | | |
@@ -60,7 +62,7 @@ Speed limits come with the roads.
 - If the work stops halfway, the card is marked as unfinished and the app says so.
 - The app changes only the card you choose. It does not touch the car.
 
-What was tested: cards made by the app run in an emulator of the car's head unit with the car's own navigation program (map, search, planning a route). A card cut in the same way was driven in one car, a 2017 to 2020 G80 with the North American map of November 2023. Other cars and other map versions are untested; a card with a layout the app does not know is refused. There is no warranty.
+What was tested: cards made by the app run in an emulator of the car's head unit with the car's own navigation program (map, search, planning a route). A card cut in the same way was driven in one car, a 2017 to 2020 G80 with the North American map of November 2023. The official **November 2026 update** (map data of July 2026) was cut and run in the emulator on 2026-12-31: map, a 198-mile route and search work. It has not been driven yet. Other cars and other map versions are untested; a card with a layout the app does not know is refused. There is no warranty.
 
 This is a private project, not connected with Genesis, Hyundai or the makers of the map. **It contains no map data** and downloads none: it works on the card you own. Do not share trimmed cards or backups, the map on them is licensed to you.
 
